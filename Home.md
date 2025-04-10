@@ -19,7 +19,7 @@
 
 - **Lisa skeem või joonis**
     
-    ![Iteratiivne tsükkel](https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Iterative_Process.svg/600px-Iterative_Process.svg.png)
+    ![{CDA27B6A-C26C-435C-8FDA-90A4DFB934D2}](https://github.com/user-attachments/assets/cd6b9e78-b2ca-4c8c-b731-392588d9c76f)
     
 - **Eelised**
     
@@ -52,7 +52,7 @@
 
 - **Lisa skeem või joonis**
     
-    ![Inkrementaalne arendus](https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Incremental_model.svg/600px-Incremental_model.svg.png)
+    ![{BDFFFC84-1C07-4B61-BA11-D96C18D54F9C}](https://github.com/user-attachments/assets/01bcda29-96b8-4670-8551-86208c6476a5)
     
 - **Eelised**
     
