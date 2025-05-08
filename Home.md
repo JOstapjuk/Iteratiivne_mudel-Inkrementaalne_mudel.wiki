@@ -1,4 +1,3 @@
-## **Wiki struktuur, mida tuleb täita:**
 
 ### **Iteratiivne mudel**
 
